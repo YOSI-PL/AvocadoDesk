@@ -25,7 +25,7 @@ Wynik drugiej komendy wpisujemy jako `KEY` w `src/common.rs` (`read_custom_clien
     git push origin avocado-1.5.4
 
 Workflow `AvocadoDesk` buduje exe i msi i publikuje je w Releases.
-Bez tagu (uruchomienie reczne) pliki sa tylko w artefaktach.
+Kazdy push na `avocado` tez buduje, wtedy pliki sa tylko w artefaktach.
 
 ## Nowa wersja RustDesk
 

@@ -3,8 +3,12 @@ name: AvocadoDesk
 on:
   workflow_dispatch:
   push:
+    branches:
+      - avocado
     tags:
       - "avocado-*"
+    paths-ignore:
+      - "**.md"
 
 env:
   APP_NAME: AvocadoDesk
