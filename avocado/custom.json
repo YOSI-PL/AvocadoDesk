@@ -1,0 +1,9 @@
+{
+  "app-name": "AvocadoDesk",
+  "override-settings": {
+    "custom-rendezvous-server": "pomoczdalna.yosi.pl",
+    "relay-server": "pomoczdalna.yosi.pl",
+    "key": "sXP1tm1UvwcYprHD9ONpXUK4I3Fd1QAdsOUfWtJMpOc=",
+    "allow-auto-update": "N"
+  }
+}
